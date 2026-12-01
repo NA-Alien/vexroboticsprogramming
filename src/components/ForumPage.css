@@ -1,5 +1,5 @@
 .home-content.forum-page { padding-bottom: 34px; }
-.catalog-heading.forum-heading { padding-bottom: 23px; }
+.catalog-heading.forum-heading { padding-bottom: 24px; border-bottom: 3px solid var(--accent); }
 
 .forum-list-heading, .forum-actions, .forum-account {
   display: flex;
@@ -11,7 +11,7 @@
 .forum-list-heading {
   justify-content: space-between;
   padding-bottom: 12px;
-  border-bottom: 2px solid var(--accent);
+  border-bottom: 1px solid var(--strong-line);
 }
 
 .forum-list-heading h2 { font-size: 21px; }
@@ -24,9 +24,9 @@
   padding: 14px 0;
   border-bottom: 1px solid var(--soft-line);
 }
-.forum-card h3 { margin-top: 4px; color: var(--accent); }
+.forum-card h3 { margin-top: 4px; color: var(--ink); font-size: 20px; }
 .forum-card h3 a { text-decoration: none; }
-.forum-card h3 a:hover { text-decoration: underline; }
+.forum-card h3 a:hover { color: var(--accent); text-decoration: underline; }
 .forum-thread { margin: 12px 0 18px; border-top: 2px solid var(--accent); }
 .forum-thread h2 { margin-top: 5px; }
 .forum-back { display: inline-block; margin-bottom: 8px; color: var(--accent); }
@@ -76,12 +76,11 @@
   text-decoration: underline;
   text-underline-offset: 3px;
 }
-.forum-sign-in-link { margin-top: 8px; min-height: 32px; font-weight: 600; }
+.forum-sign-in-link { margin-top: 8px; min-height: 44px; font-weight: 600; }
 .forum-auth {
   margin-bottom: 8px;
   padding: 16px;
-  border: 1px solid var(--line);
-  border-top: 2px solid var(--accent);
+  border-top: 3px solid var(--accent);
   background: var(--hover);
   overflow-wrap: anywhere;
 }
@@ -106,6 +105,7 @@
 .forum-page input, .forum-page select, .forum-page textarea {
   width: 100%;
   min-width: 0;
+  min-height: 44px;
   padding: 6px 8px;
   border: 1px solid var(--strong-line);
   border-radius: 2px;
